@@ -468,6 +468,11 @@ textarea {
   color: var(--ink-soft);
 }
 
+.partner-bio {
+  margin-top: 0.7rem !important;
+  font-size: 0.95rem;
+}
+
 .quote {
   margin: 2rem 0 0;
   padding: 1.4rem 0 0;
